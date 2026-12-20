@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Капельницы для здоровья, красоты, продуктивности и похудения — клиника «Спектр»</title>
+  <meta name="description" content="Отделение IV-терапии и превентивной медицины в клинике пластической хирургии «Спектр». Кутузовский проспект, 59А, Москва.">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!--Шаблон пакета с капельницей-->
+<template id="bag-tpl">
+  <div class="bag">
+    <img class="bag__img" src="assets/img/bag.png" alt="">
+  </div>
+</template>
+
+<!-- Шаблон формы -->
+<template id="form-tpl">
+  <form class="form" novalidate>
+    <label class="field"><input class="field__input" type="text" name="name" placeholder="Имя" autocomplete="name"></label>
+    <label class="field"><input class="field__input" type="tel" name="phone" placeholder="Телефон" autocomplete="tel" inputmode="tel"></label>
+    <label class="agree">
+      <input class="agree__input" type="checkbox" name="agree" checked>
+      <span class="agree__box"><img src="assets/icons/tick.svg" alt="" width="16" height="16"></span>
+      <span class="agree__text">Согласен на обработку персональных данных</span>
+    </label>
+    <p class="form__error" role="alert" hidden></p>
+    <button class="btn btn--block" type="submit">Записаться</button>
+  </form>
+</template>
+
+<main class="page">
+
+  <!--HERO-->
+  <section class="hero" id="top">
+    <div class="hero__photo">
+      <img class="hero__video" src="assets/img/hero.png" alt="">
+      <div class="hero__glow"></div>
+      <div class="hero__fade"></div>
+
+      <div class="hero__bar">
+        <a class="logo" href="#top" aria-label="Спектр"><img src="assets/img/logo.png" alt="Спектр"></a>
+        <p class="hero__tagline">Отделение IV-терапии и превентивной медицины в клинике пластической хирургии «Спектр»</p>
+        <div class="phone-pill">
+          <a class="phone-pill__num" href="tel:+74951834188">+7 (495) 183-41-88</a>
+          <button class="btn btn--sm" type="button" data-open="booking">Записаться</button>
+        </div>
+        <a class="phone-round" href="tel:+74951834188" aria-label="Позвонить">
+          <img src="assets/icons/phone.svg" alt="" width="24" height="24">
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__tagline hero__tagline--text">Отделение IV-терапии и превентивной медицины в клинике пластической хирургии «Спектр»</p>
+      <h1 class="hero__title">
+        <span class="light">Капельницы</span>
+        <span class="light">для <b>здоровья,</b></span>
+        <b>красоты,</b>
+        <b>продуктивности</b>
+        <span class="light">и похудения</span>
+      </h1>
+      <p class="hero__lead">Современная инфузионная терапия для здоровья, энергии и красоты с индивидуальным подбором в клинике на Кутузовском проспекте</p>
+      <button class="btn btn--lg" type="button" data-open="booking">Записаться на консультацию</button>
+    </div>
+  </section>
+
+  <!--ЛОНГРИД-->
+  <section class="longread">
+    <div class="longread__grid">
+      <h2 class="h-xl"><span class="light">Что такое</span><br><b>IV-терапия?</b></h2>
+
+      <div class="longread__body">
+        <p class="longread__lead">Капельница, или инфузионная терапия, это медленное введение лекарственного препарата в кровеносное русло. Для пациента такой способ комфортнее внутримышечных и внутривенных инъекций: препарат действует дольше, а его концентрация растёт плавно.</p>
+        <p class="longread__text">Мы собрали протоколы капельниц для восполнения дефицита витаминов, восстановления, поддержки иммунитета и снижения веса. Состав врач подбирает персонально по вашим показателям, а медицинский персонал следит за состоянием на протяжении всей процедуры.</p>
+
+        <div class="indications">
+          <article class="ind ind--yes">
+            <h3 class="h3">Показания</h3>
+            <ul class="ind__list">
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Подтверждённый анализами дефицит железа, витаминов или микроэлементов</span></li>
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Обезвоживание и потеря электролитов</span></li>
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Подготовка к операции и восстановление после неё</span></li>
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Длительные физические и эмоциональные нагрузки, снижение тонуса</span></li>
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Восстановление после перенесённой инфекции</span></li>
+              <li><img class="ico ico--brand" src="assets/icons/check.svg" alt=""><span>Поддержка организма в программе снижения веса под контролем врача</span></li>
+            </ul>
+          </article>
+          <article class="ind ind--no">
+            <h3 class="h3">Противопоказания</h3>
+            <ul class="ind__list">
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Аллергия на компоненты раствора</span></li>
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Тяжёлая сердечная или почечная недостаточность</span></li>
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Тромбоз и нарушения свёртываемости крови</span></li>
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Воспаление или повреждение кожи в месте введения</span></li>
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Острые состояния с высокой температурой</span></li>
+              <li><img class="ico ico--warn" src="assets/icons/alert.svg" alt=""><span>Беременность и грудное вскармливание: решение принимает врач</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--3. КАТАЛОГ-->
+  <section class="catalog" id="catalog">
+    <div class="catalog__panel">
+      <h2 class="h-xl"><span class="light">Наши</span> <b>капельницы</b></h2>
+
+      <div class="tabs-wrap">
+        <div class="tabs" role="tablist" id="tabs"></div>
+      </div>
+
+      <div class="tiles" id="tiles"></div>
+
+      <div class="more" id="more" hidden>
+        <button class="btn-outline" type="button" id="moreBtn"></button>
+      </div>
+    </div>
+  </section>
+
+  <!--ВИДЕО С ВРАЧОМ-->
+  <section class="doctor">
+    <div class="doctor__pattern" aria-hidden="true"></div>
+
+    <div class="doctor__name">
+      <h2><b>Ульянова</b><br><span class="light">Юлия</span><br><span class="light">Владимировна</span></h2>
+    </div>
+
+    <div class="doctor__photo"><img src="assets/img/doctor.png" alt="Ульянова Юлия Владимировна"></div>
+
+    <div class="doctor__info">
+      <p class="doctor__role">Заведующая IV терапии, врач превентивной медицины, нутрициолог</p>
+      <button class="video-btn" type="button" id="videoBtn">
+        <span class="video-btn__play"><img src="assets/icons/play.svg" alt="" width="26" height="26"></span>
+        <span class="video-btn__text">
+          <strong>Смотреть видео</strong>
+          <span>Что такое инфузионная терапия</span>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!--ЗАПИСЬ НА КОНСУЛЬТАЦИЮ-->
+  <section class="consult" id="consult">
+    <div class="consult__panel">
+      <div class="consult__text">
+        <h2 class="h-xl"><span class="light">Запись на</span><br><b>консультацию</b></h2>
+        <p>Врач подберёт состав капельницы по вашим показателям</p>
+      </div>
+      <div class="consult__bag" data-bag data-scale="1.84" aria-hidden="true"></div>
+      <div class="consult__form" data-form></div>
+    </div>
+  </section>
+
+  <!--ПОЧЕМУ МЫ-->
+  <section class="why">
+    <h2 class="h-xxl"><span class="light">Почему</span> <b>мы?</b></h2>
+    <div class="why__grid">
+      <article class="perk">
+        <div class="perk__art"><img src="assets/img/stetch.png" alt="" style="--w:215;--h:211"></div>
+        <h3 class="perk__title">Осмотр врача до процедуры</h3>
+        <p class="perk__text">Врач оценит самочувствие, анализы и противопоказания</p>
+      </article>
+      <article class="perk">
+        <div class="perk__art"><img src="assets/img/amp.png" alt="" style="--w:117;--h:215"></div>
+        <h3 class="perk__title">Сертифицированные препараты</h3>
+        <p class="perk__text">Официальные поставщики и одноразовые системы</p>
+      </article>
+      <article class="perk">
+        <div class="perk__art"><img src="assets/img/tag.png" alt="" style="--w:197;--h:215"></div>
+        <h3 class="perk__title">Цена известна заранее</h3>
+        <p class="perk__text">Стоимость указана в каталоге, врач подтвердит её до начала</p>
+      </article>
+      <article class="perk">
+        <div class="perk__art"><img src="assets/img/cert.png" alt="" style="--w:215;--h:206"></div>
+        <h3 class="perk__title">Лицензированная клиника</h3>
+        <p class="perk__text">Работаем по медицинской лицензии, копии доступны в клинике</p>
+      </article>
+    </div>
+  </section>
+
+  <!--ФУТЕР-->
+  <footer class="footer">
+    <div class="footer__panel">
+      <div class="footer__top">
+        <a class="logo logo--lg" href="#top" aria-label="Спектр"><img src="assets/img/logo.png" alt="Спектр"></a>
+        <p class="footer__addr">Кутузовский проспект, 59А, Москва</p>
+        <a class="footer__phone" href="tel:+74951834188">+7 (495) 183-41-88</a>
+        <button class="btn" type="button" data-open="booking">Записаться</button>
+      </div>
+      <hr class="footer__line">
+      <div class="footer__legal">
+        <p>Обращаем ваше внимание на то, что данный интернет-сайт носит исключительно информационный характер и ни при каких условиях не является публичной офертой, определяемой положениями Статьи 437 (2) Гражданского кодекса Российской Федерации.</p>
+        <p>Информация о ценах носит уведомительный характер и не является публичной офертой. Стоимость медицинских услуг определяется после очной консультации у специалистов. Действующий прейскурант, заверенный печатью и подписью руководителя, находится на информационном стенде Клиники.</p>
+        <p>Деятельность организации осуществляется на основании действующей лицензии, выданной Департаментом здравоохранения города Москвы.</p>
+      </div>
+      <p class="footer__warn">Имеются противопоказания. Необходимо проконсультироваться со специалистом!</p>
+    </div>
+  </footer>
+</main>
+
+<!--МОДАЛКА: КАПЕЛЬНИЦА-->
+<div class="overlay" id="modal-drip" hidden>
+  <div class="modal modal--drip" role="dialog" aria-modal="true" aria-labelledby="dripTitle">
+    <div class="modal__handle" data-handle><span></span></div>
+    <div class="drip__scene" id="dripScene"></div>
+    <div class="drip__body">
+      <h2 class="drip__title" id="dripTitle"></h2>
+      <p class="drip__text" id="dripText"></p>
+      <div class="prices" id="dripPrices"></div>
+      <button class="btn btn--modal" type="button" data-open="booking">Записаться</button>
+    </div>
+    <button class="modal__close" type="button" aria-label="Закрыть" data-close><img src="assets/icons/close.svg" alt="" width="24" height="24"></button>
+  </div>
+</div>
+
+<!--МОДАЛКА: ЗАПИСЬ-->
+<div class="overlay" id="modal-booking" hidden>
+  <div class="modal modal--booking" role="dialog" aria-modal="true" aria-labelledby="bookTitle">
+    <div class="modal__handle" data-handle><span></span></div>
+    <h2 class="h-xl" id="bookTitle"><span class="light">Запись на</span><br><b>консультацию</b></h2>
+    <p class="booking__lead">Врач подберёт состав капельницы по вашим показателям</p>
+    <div data-form></div>
+    <button class="modal__close" type="button" aria-label="Закрыть" data-close><img src="assets/icons/close.svg" alt="" width="24" height="24"></button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
